@@ -534,6 +534,7 @@ function menu(primary: HomeHost | null, feed: HomeFeed, focusJoin: () => void): 
       // where the host has an AI storyteller to run it.
       if (primary.offersStory) {
         items.push({ label: "Quick start", glyph: "ui-quickstart", tour: "tile-quick-start", sub: STARTING_ROUTES.starter, onClick: (btn) => openHost(primary, "/?new=starter", btn) });
+        items.push({ label: "Solo adventure", glyph: "ui-solo", tour: "tile-solo", sub: STARTING_ROUTES.solo, onClick: (btn) => openHost(primary, "/?new=solo", btn) });
       }
       items.push({ label: "New campaign", glyph: "ui-new", tour: "tile-new-campaign", sub: STARTING_ROUTES.new, onClick: (btn) => openHost(primary, "/?new=1", btn) });
     }
